@@ -636,31 +636,37 @@ body{touch-action:pan-y pinch-zoom}
   </div>
 </div>
 
-<!-- ============ MANIFESTE ============ -->
-<section class="sec-nuit sec-photo">
-  <div class="fond"><img src="images/racines.jpg" alt="" aria-hidden="true"></div>
-  <div class="wrap duo">
-    <div>
-      <p class="kicker">Notre raison d'être</p>
-      <p class="credo">Être propriétaire d'une maison ne devrait pas être le but d'une vie,<br>mais plutôt <span>le début</span>.</p>
+<!-- ============ BRIQUETERIE ============ -->
+<section id="briqueterie">
+  <div class="wrap">
+    <p class="kicker">Aujourd'hui, à Toumodi</p>
+    <h2 class="titre">Notre briqueterie, en vraies photos.</h2>
+    <p class="chapo">
+      Nos premières briques sont sorties du four. De l'argile moulée à la brique cuite, voici ce qui se passe
+      chez nous, en bordure de l'autoroute A3.
+    </p>
+    <style>
+.briq-mos{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,17vw,250px);gap:12px;margin:30px 0 8px}
+.briq-mos figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#3a2a20;box-shadow:0 14px 34px rgba(11,26,43,.18)}
+.briq-mos figure.g{grid-column:span 2;grid-row:span 2}.briq-mos figure.l{grid-column:span 2}
+.briq-mos img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.briq-mos figure:hover img{transform:scale(1.04)}
+.briq-mos figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 13px;color:#fff;font-size:14px;line-height:1.35;background:linear-gradient(180deg,rgba(11,26,43,0),rgba(11,26,43,.88))}
+.briq-mos figcaption b{display:block;font-family:var(--display);font-size:18px}
+.briq-mos figure.g figcaption{font-size:16px;padding:60px 22px 18px}.briq-mos figure.g figcaption b{font-size:26px}
+.briq-mos-pied{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:18px;font-size:14px;opacity:.85}
+@media(max-width:760px){.briq-mos{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.briq-mos figure.g{grid-column:span 2;grid-row:span 2}}
+</style>
+    <div class="briq-mos">
+      <figure class=g><img src="images/briqueterie/briques-cuites-tas.jpg?v=3" alt="Briques de terre cuite de notre première fournée, à la briqueterie de Toumodi, à la briqueterie de Toumodi" loading="eager"><figcaption><b>La première fournée</b>Nos premières briques sont sorties du four, à Toumodi.</figcaption></figure>
+      <figure><img src="images/briqueterie/briques-crues-gros-plan.jpg?v=3" alt="Briques crues grand format fraîchement moulées, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Façonnées</b>Notre argile, moulée en grand format.</figcaption></figure>
+      <figure><img src="images/briqueterie/briques-crues-sechage.jpg?v=3" alt="Rangées de briques crues séchant à l'air sous abri, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Séchées à l'air</b>Sous abri, le temps qu'il faut.</figcaption></figure>
+      <figure><img src="images/briqueterie/sechoir-allee-1.jpg?v=3" alt="Allée du séchoir couvert, briques crues empilées des deux côtés, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Le séchoir</b>Des milliers de briques avant le feu.</figcaption></figure>
+      <figure><img src="images/briqueterie/briques-crues-bien-sechees.jpg?v=3" alt="Briques crues bien séchées, rangées sous le hangar de séchage, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Bien séchées</b>Une brique bien séchée cuit sans se fendre.</figcaption></figure>
+      <figure class=l><img src="images/briqueterie/briques-cuites-gros-plan.jpg?v=3" alt="Gros plan sur des briques de terre cuite de la première fournée, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Prêtes à bâtir</b>La couleur de la terre, pour toujours.</figcaption></figure>
+      <figure class=l><img src="images/briqueterie/sechoir-allee-2.jpg?v=3" alt="Le grand séchoir couvert de la briqueterie de Toumodi, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Notre séchoir couvert</b>À Toumodi, en bordure de l’autoroute A3.</figcaption></figure>
     </div>
-    <div>
-      <p class="txt">
-        Chez nous, on ne construit pas un abri. On construit le lieu où l'on naît, où l'on reçoit,
-        où l'on veille les anciens. La maison est le premier investissement d'une famille et le dernier
-        qu'elle accepte de perdre.
-      </p>
-      <p class="txt">
-        Alors la question n'est pas seulement « combien ça coûte ». Elle est aussi :
-        <strong>dans quoi allez-vous vivre durant votre passage terrestre ?
-        Que léguez-vous à votre descendance ?</strong>
-      </p>
-      <p class="txt" style="margin-bottom:0">
-        Le dérèglement climatique nous oblige à revenir aux fondamentaux. Bâtir avec la terre que nous
-        avons sous les pieds plutôt qu'avec des matériaux qui traversent la planète, c'est préserver
-        l'écosystème. Pas seulement pour nous. Pour ceux qui viennent après.
-      </p>
-    </div>
+    <div class="briq-mos-pied"><span>Photos prises chez nous, à Toumodi, retouchées pour la lumière et la netteté.</span><a class="btn btn-wa" href="https://wa.me/2250585794969?text=Bonjour%2C%20j%27ai%20vu%20vos%20briques%20de%20terre%20cuite.%20Je%20voudrais%20mon%20prix%20au%20m%C2%B2." target="_blank" rel="noopener">Mon prix au m² sur WhatsApp</a></div>
   </div>
 </section>
 
@@ -707,37 +713,31 @@ body{touch-action:pan-y pinch-zoom}
   </div>
 </section>
 
-<!-- ============ BRIQUETERIE ============ -->
-<section id="briqueterie">
-  <div class="wrap">
-    <p class="kicker">Aujourd'hui, à Toumodi</p>
-    <h2 class="titre">Notre briqueterie, en vraies photos.</h2>
-    <p class="chapo">
-      Nos premières briques sont sorties du four. De l'argile moulée à la brique cuite, voici ce qui se passe
-      chez nous, en bordure de l'autoroute A3.
-    </p>
-    <style>
-.briq-mos{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,17vw,250px);gap:12px;margin:30px 0 8px}
-.briq-mos figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#3a2a20;box-shadow:0 14px 34px rgba(11,26,43,.18)}
-.briq-mos figure.g{grid-column:span 2;grid-row:span 2}.briq-mos figure.l{grid-column:span 2}
-.briq-mos img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
-.briq-mos figure:hover img{transform:scale(1.04)}
-.briq-mos figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 13px;color:#fff;font-size:14px;line-height:1.35;background:linear-gradient(180deg,rgba(11,26,43,0),rgba(11,26,43,.88))}
-.briq-mos figcaption b{display:block;font-family:var(--display);font-size:18px}
-.briq-mos figure.g figcaption{font-size:16px;padding:60px 22px 18px}.briq-mos figure.g figcaption b{font-size:26px}
-.briq-mos-pied{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:18px;font-size:14px;opacity:.85}
-@media(max-width:760px){.briq-mos{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.briq-mos figure.g{grid-column:span 2;grid-row:span 2}}
-</style>
-    <div class="briq-mos">
-      <figure class=g><img src="images/briqueterie/briques-cuites-tas.jpg" alt="Briques de terre cuite de notre première fournée, à la briqueterie de Toumodi, à la briqueterie de Toumodi" loading="eager"><figcaption><b>La première fournée</b>Nos premières briques sont sorties du four, à Toumodi.</figcaption></figure>
-      <figure><img src="images/briqueterie/briques-crues-gros-plan.jpg" alt="Briques crues grand format fraîchement moulées, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Façonnées</b>Notre argile, moulée en grand format.</figcaption></figure>
-      <figure><img src="images/briqueterie/briques-crues-sechage.jpg" alt="Rangées de briques crues séchant à l'air sous abri, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Séchées à l'air</b>Sous abri, le temps qu'il faut.</figcaption></figure>
-      <figure><img src="images/briqueterie/sechoir-allee-1.jpg" alt="Allée du séchoir couvert, briques crues empilées des deux côtés, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Le séchoir</b>Des milliers de briques avant le feu.</figcaption></figure>
-      <figure><img src="images/briqueterie/briques-crues-bien-sechees.jpg" alt="Briques crues bien séchées, rangées sous le hangar de séchage, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Bien séchées</b>Une brique bien séchée cuit sans se fendre.</figcaption></figure>
-      <figure class=l><img src="images/briqueterie/briques-cuites-gros-plan.jpg" alt="Gros plan sur des briques de terre cuite de la première fournée, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Prêtes à bâtir</b>La couleur de la terre, pour toujours.</figcaption></figure>
-      <figure class=l><img src="images/briqueterie/sechoir-allee-2.jpg" alt="Le grand séchoir couvert de la briqueterie de Toumodi, à la briqueterie de Toumodi" loading="lazy"><figcaption><b>Notre séchoir couvert</b>À Toumodi, en bordure de l’autoroute A3.</figcaption></figure>
+<!-- ============ MANIFESTE ============ -->
+<section class="sec-nuit sec-photo">
+  <div class="fond"><img src="images/briqueterie/sechoir-allee-1.jpg?v=3" alt="" aria-hidden="true"></div>
+  <div class="wrap duo">
+    <div>
+      <p class="kicker">Notre raison d'être</p>
+      <p class="credo">Être propriétaire d'une maison ne devrait pas être le but d'une vie,<br>mais plutôt <span>le début</span>.</p>
     </div>
-    <div class="briq-mos-pied"><span>Photos prises chez nous, à Toumodi, retouchées pour la lumière et la netteté.</span><a class="btn btn-wa" href="https://wa.me/2250585794969?text=Bonjour%2C%20j%27ai%20vu%20vos%20briques%20de%20terre%20cuite.%20Je%20voudrais%20mon%20prix%20au%20m%C2%B2." target="_blank" rel="noopener">Mon prix au m² sur WhatsApp</a></div>
+    <div>
+      <p class="txt">
+        Chez nous, on ne construit pas un abri. On construit le lieu où l'on naît, où l'on reçoit,
+        où l'on veille les anciens. La maison est le premier investissement d'une famille et le dernier
+        qu'elle accepte de perdre.
+      </p>
+      <p class="txt">
+        Alors la question n'est pas seulement « combien ça coûte ». Elle est aussi :
+        <strong>dans quoi allez-vous vivre durant votre passage terrestre ?
+        Que léguez-vous à votre descendance ?</strong>
+      </p>
+      <p class="txt" style="margin-bottom:0">
+        Le dérèglement climatique nous oblige à revenir aux fondamentaux. Bâtir avec la terre que nous
+        avons sous les pieds plutôt qu'avec des matériaux qui traversent la planète, c'est préserver
+        l'écosystème. Pas seulement pour nous. Pour ceux qui viennent après.
+      </p>
+    </div>
   </div>
 </section>
 
@@ -753,7 +753,7 @@ body{touch-action:pan-y pinch-zoom}
 
     <div class="gamme">
       <article class="prod">
-        <div class="prod__ph"><img src="images/briqueterie/briques-cuites-tas.jpg" alt="Nos briques pleines de la première fournée, à Toumodi" loading="lazy"></div>
+        <div class="prod__ph"><img src="images/briqueterie/briques-cuites-tas.jpg?v=3" alt="Nos briques pleines de la première fournée, à Toumodi" loading="lazy"></div>
         <h4>Brique pleine</h4>
         <p>Mur porteur, clôture, ouvrages exposés. La plus dense de la gamme.</p>
         <div class="px">Vendue au m²<small>55 briques par m² de mur · devis dans la journée</small></div>
@@ -806,7 +806,7 @@ body{touch-action:pan-y pinch-zoom}
 
 <!-- ============ CHIFFRER ============ -->
 <section id="chiffrer" class="sec-argile sec-photo-clair">
-  <div class="fond"><img src="images/fond-briques.jpg" alt="" aria-hidden="true"></div>
+  <div class="fond"><img src="images/briqueterie/briques-cuites-tas.jpg?v=3" alt="" aria-hidden="true"></div>
   <div class="wrap">
     <p class="kicker">Chiffrer</p>
     <h2 class="titre">Combien de briques pour vos murs.</h2>
@@ -852,7 +852,7 @@ body{touch-action:pan-y pinch-zoom}
 
 <!-- ============ POURQUOI ============ -->
 <section id="pourquoi" class="sec-nuit sec-photo">
-  <div class="fond"><img src="images/parement-mur.jpg" alt="" aria-hidden="true"></div>
+  <div class="fond"><img src="images/briqueterie/sechoir-allee-2.jpg?v=3" alt="" aria-hidden="true"></div>
   <div class="wrap">
     <p class="kicker">Terre cuite ou parpaing</p>
     <h2 class="titre">Ce que la terre fait, et ce qu'elle ne fait pas.</h2>
@@ -909,7 +909,7 @@ body{touch-action:pan-y pinch-zoom}
           datées, y compris celles qui prennent du retard.
         </p>
       </div>
-      <div><span class="zoom"><img src="images/briqueterie/briques-crues-sechage.jpg" alt="Nos briques crues séchant à l'air sous abri, à la briqueterie de Toumodi"></span></div>
+      <div><span class="zoom"><img src="images/briqueterie/briques-crues-sechage.jpg?v=3" alt="Nos briques crues séchant à l'air sous abri, à la briqueterie de Toumodi"></span></div>
     </div>
 
     <ol class="etapes">
