@@ -161,6 +161,8 @@
     if (!f.nom.value.trim()) return dire('Merci d\'indiquer votre nom.', false);
     if (!f.telephone.value.trim() && !f.email.value.trim()) return dire('Merci d\'indiquer un numéro WhatsApp ou une adresse électronique.', false);
     if (!f.consentement.checked) return dire('Merci de cocher la case qui nous autorise à vous recontacter.', false);
+    // L'annonce sur laquelle il vient de cliquer (actualites.js) l'emporte sur celle de l'arrivée.
+    try { campagne = sessionStorage.getItem('mkw-campagne') || campagne; } catch (e) { /* stockage refusé */ }
     var services = [].slice.call(form.querySelectorAll('input[name=services]:checked')).map(function (c) { return c.value; });
     var demande = {
       nom: f.nom.value, segment: f.segment.value, telephone: f.telephone.value, email: f.email.value,
