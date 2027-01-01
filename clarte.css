@@ -1,0 +1,146 @@
+/* CLARTÉ — les couleurs claires, communes à mienyakwaiso.com et terrecuite.ci.
+   La MÊME copie dans les deux dépôts : toute retouche se reporte dans l'autre.
+   Elle passe après les styles de la page et ne change que les couleurs et la lumière.
+   Pour revenir à l'ancien habillage : retirer la ligne <link ... clarte.css> des pages.
+
+   Blanc pour respirer, abricot et ciel pour alterner, orange soleil pour donner envie,
+   bleu franc pour la confiance, terre cuite pour les petits titres. */
+html:root{
+  --bleu:#2F8FEA; --bleu-fonce:#1257A8; --orange:#FFA51F; --orange-fonce:#B5471F;
+  --cuite:#B5471F; --soleil:#FFC45C; --abricot:#FFF3E3; --ciel:#EAF5FF;
+  --terre:#1257A8; --argile:#FFF3E3; --sable:#EAF5FF;
+  --encre:#1B3550; --nuit:#EAF5FF; --papier:#FFFFFF; --gris:#4C5F72; --ligne:#DDE8F2;
+}
+
+/* ---- menu ---- */
+body header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--ligne);box-shadow:0 4px 20px rgba(18,87,168,.08)}
+body nav a{color:#33506C}
+body nav a:hover,body nav a.actif{color:var(--bleu-fonce)}
+body nav a.btn-wa{color:#062d13}
+body .burger{background:var(--ciel);border-color:var(--ligne);color:var(--bleu-fonce)}
+body .jauge{background:linear-gradient(90deg,var(--soleil),var(--orange));box-shadow:none}
+@media(max-width:1000px){body nav{border-top-color:var(--ligne)}body nav a{color:#33506C}body nav a.actif{color:var(--bleu-fonce)}}
+
+/* ---- boutons ---- */
+body .btn-bleu{background:var(--bleu-fonce);color:#fff}
+body .btn-ghost,body .btn-clair{background:#fff;color:var(--bleu-fonce);border:1.5px solid var(--bleu-fonce)}
+body .btn-orange{box-shadow:0 8px 20px rgba(255,165,31,.32)}
+
+/* ---- bannière aux trois métiers : la photo en plein jour, le texte sur blanc ---- */
+body .banniere,body .trio{background:#fff}
+body .trio{gap:6px}
+body .banniere::after,body .pan::after,body .pan:hover::after{background:none}
+body .pan__in{background:#fff;padding:24px 26px 26px;animation:none;border-top:5px solid var(--bleu)}
+body .pan:nth-child(2) .pan__in{border-top-color:var(--orange)}
+body .pan:nth-child(3) .pan__in{border-top-color:var(--cuite)}
+body .pan__in h2,body .pan__in p,body .pan__go{text-shadow:none}
+body .pan h2,body .pan__go{color:var(--encre)}
+body .pan p{color:var(--gris)}
+body .pan__tag{box-shadow:none}
+body .tag-ok{background:#D5EAFF;color:#0B3F7C}
+body .marque img,body .hero img.marque{box-shadow:0 16px 40px rgba(27,53,80,.3),0 0 0 4px #fff}
+@media(min-width:1001px){body .pan img{height:76%}body .pan__in{min-height:26%}body .marque{top:38%}}
+@media(max-width:1000px){body .pan__in{padding:13px 17px 15px;border-top-width:4px}body .pan{min-height:330px}body .pan img{height:190px}body .marque{top:7.6%}}
+
+/* ---- bannière de terrecuite.ci ---- */
+body .hero{background:#fff}
+body .hero::after{background:linear-gradient(100deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.93) 38%,rgba(255,250,242,.55) 60%,rgba(255,250,242,0) 82%)}
+body .hero h1{color:var(--encre)}
+body .hero h1 em,body .hero .eyebrow{color:var(--cuite)}
+body .hero p{color:#3B5068;max-width:44ch}
+body .hero .socle{background:#fff;border-top:5px solid var(--orange);backdrop-filter:none}
+body .hero .socle li{color:var(--gris);border-color:var(--ligne)}
+body .hero .socle b{color:var(--cuite)}
+@media(max-width:1000px){
+  body .hero::after{background:linear-gradient(180deg,rgba(255,255,255,.93),rgba(255,250,242,.86))}
+  body .hero .socle{background:#fff;border-top:4px solid var(--orange)}
+}
+
+/* ---- bandeau des valeurs ---- */
+body .promesse{background:var(--soleil);color:#3A2200}
+body .promesse li::before{background:var(--cuite)}
+
+/* ---- grandes sections : plus aucun fond nuit ---- */
+body .kicker,body .sec-encre .kicker,body .sec-nuit .kicker,body .bande .kicker{color:var(--cuite)}
+body .sec-encre,body .sec-nuit{background:var(--ciel);color:var(--encre)}
+body .sec-encre.sec-photo,body .sec-nuit.sec-photo{background:var(--abricot)}
+body .sec-photo>.fond::after{background:linear-gradient(165deg,rgba(255,246,234,.95) 0%,rgba(255,246,234,.89) 50%,rgba(255,246,234,.95) 100%)}
+body .sec-encre :is(h2,h3,h4),body .sec-nuit :is(h2,h3,h4),body .bande :is(h2,h3,h4){color:var(--encre)}
+body :is(.sec-encre,.sec-nuit) :is(.chapo,.txt,.note){color:var(--gris)}
+body .sec-nuit .txt strong{color:var(--encre)}
+body .briq-mos-pied{opacity:1}
+/* quelques teintes sont écrites dans la page elle-même */
+body [style*="#8FA4B8"]{color:var(--gris)!important;border-color:var(--ligne)!important}
+body :is(.calc,.note,.calc .note) a[style*="--orange"]{color:var(--cuite)!important}
+body .manif p{color:#3B5068}
+body .manif p strong,body .manif .grand{color:var(--encre)}
+body .credo span{color:var(--cuite)}
+
+/* ---- bandes photo ---- */
+body .bande::after{background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.92) 50%,rgba(255,255,255,.12) 100%)}
+body .bande p{color:#3B5068}
+@media(max-width:1000px){body .bande::after{background:rgba(255,255,255,.92)}}
+body .contre div{background:#fff;border:1px solid var(--ligne);box-shadow:0 8px 24px rgba(27,53,80,.07)}
+body .contre p{color:var(--gris)}
+body .contre .oui{border-top:4px solid var(--orange)}
+body .contre .oui h4{color:var(--cuite)}
+
+/* ---- cartes ---- */
+body :is(.sec-encre,.sec-nuit) .prod,body .invc{background:#fff;border-color:var(--ligne)}
+body :is(.sec-encre,.sec-nuit) .prod p,body .invc li,body :is(.sec-encre,.sec-nuit) .prod .px small,body :is(.sec-encre,.sec-nuit) .fait span{color:var(--gris)}
+body .prod .px,body :is(.sec-encre,.sec-nuit) .prod .px{color:var(--cuite);border-color:var(--ligne)}
+body .st-2{background:#D5EAFF;color:#0B3F7C;border-color:#B5D8FB}
+body .fam__cpt{background:rgba(255,255,255,.94);color:var(--bleu-fonce)}
+body .tbl tbody tr:nth-child(even){background:#F6FAFE}
+body .pros .zone,body .fournisseurs{background:#fff}
+body .recap .lignes li.total span:last-child{color:var(--cuite)}
+
+/* ---- calculateur ---- */
+body .calc{background:#fff;border:1px solid var(--ligne);border-top:5px solid var(--orange);box-shadow:0 18px 44px rgba(27,53,80,.13)}
+body .calc label,body .calc .lignes li span:last-child,body .calc .lignes li.total{color:var(--encre)}
+body .calc input{background:#fff;border-color:#B9CFE3;color:var(--encre)}
+body .calc .unite{background:var(--ciel);color:var(--bleu-fonce)}
+body .calc .lignes li{color:var(--gris);border-bottom-color:#CBDCEB}
+body .calc .lignes li.total span:last-child{color:var(--cuite)}
+body .eur{color:var(--gris)}
+
+/* ---- dix ans ---- */
+body .dixans{background:linear-gradient(120deg,#FFD07A,#FFB640);color:#3A2200}
+body .dixans::before{background:radial-gradient(ellipse 50% 90% at 8% 50%,rgba(255,255,255,.5),transparent 65%)}
+body .dixans__n b{color:#A33A14}
+body .dixans__n em,body .dixans p{color:#4E3208}
+body .dixans h3,body .dixans strong{color:#3A2200}
+
+/* ---- légendes des photos : un voile court et chaud, pas un bandeau noir ---- */
+body .hcell,body .briq-mos figure,body .briq14 button,body .feu2{background:#F3D9C4}
+body .hcell figcaption,body .briq-mos figcaption,body .briq14 span{
+  background:linear-gradient(180deg,rgba(92,36,12,0),rgba(92,36,12,.62) 55%,rgba(92,36,12,.82));text-shadow:0 1px 5px rgba(60,20,4,.6)}
+body .feu2 b{background:#fff;color:var(--cuite);box-shadow:0 4px 14px rgba(60,20,4,.25)}
+body .zoom,body .duo img{box-shadow:0 18px 44px rgba(27,53,80,.15)}
+body .gal{background:rgba(27,53,80,.82)}
+body .bulle{background:#fff;color:var(--encre);border-color:var(--ligne);box-shadow:0 14px 40px rgba(27,53,80,.25)}
+body .bulle .rang{color:var(--gris)}
+
+/* ---- actualités et formulaire, posés par leurs scripts ---- */
+body .mkw-actus h2,body .mkw-demande h2{color:var(--encre)}
+body .mkw-actus{background:#fff}
+body .mkw-demande{background:var(--abricot)}
+body .mkw-demande .mkw-envoyer{color:#3A2200}
+
+/* ---- appel final et bas de page ---- */
+body .cta-final,body .final{background:linear-gradient(120deg,#FFD07A,#FFB640)}
+body :is(.cta-final,.final) h2{color:#3A2200}
+body :is(.cta-final,.final) p{color:#4E3208}
+body :is(.cta-final,.final) :is(.btn-ghost,.btn-clair){color:#3A2200;border-color:#3A2200;background:transparent}
+body footer{background:var(--bleu-fonce);color:#DCEBFA}
+body footer a:hover{color:var(--soleil)}
+body footer a[style]{color:var(--soleil)!important}
+body .avert{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#DCEBFA}
+body .avert b{color:#fff}
+body .legal{border-color:rgba(255,255,255,.25);color:#DCEBFA}
+body .marques{border-color:rgba(255,255,255,.25)}
+body :is(.marques__t,.marques__n){color:#DCEBFA}
+body .marques img{opacity:.92}
+
+/* ---- calculateur de terrecuite.ci : la photo reste, le texte se lit ---- */
+body .sec-photo-clair>.fond::after{background:linear-gradient(100deg,rgba(255,246,234,.96) 0%,rgba(255,246,234,.92) 55%,rgba(255,246,234,.72) 100%)}
