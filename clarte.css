@@ -144,3 +144,40 @@ body .marques img{opacity:.92}
 
 /* ---- calculateur de terrecuite.ci : la photo reste, le texte se lit ---- */
 body .sec-photo-clair>.fond::after{background:linear-gradient(100deg,rgba(255,246,234,.96) 0%,rgba(255,246,234,.92) 55%,rgba(255,246,234,.72) 100%)}
+
+/* ================= 1er janvier 2027 : orange des Pays-Bas et bleu de France, tels quels ================= */
+html:root{--bleu:#318CE7;--orange:#FF9B00;--soleil:#FF9B00}
+body .promesse,body .dixans,body .cta-final,body .final{background:#FF9B00}
+body .promesse li::before{background:#fff}
+body .dixans p,body .dixans__n em,body :is(.cta-final,.final) p{color:#3A2200}
+body .dixans__n b{color:#3A2200}
+body .btn-orange,body .mkw-demande .mkw-envoyer{background:#FF9B00;color:#3A2200;box-shadow:0 8px 20px rgba(255,155,0,.3)}
+body .hero h1 em{background:#FF9B00;color:var(--encre);padding:0 .14em .04em;border-radius:.14em}
+body .hero h1 .ici{border-bottom:0}
+body footer :is(a:hover,a[style]){color:#FFD796!important}
+/* les écriteaux en bleu de France */
+body .kicker,body :is(.sec-encre,.sec-nuit,.bande,.pros,.fournisseurs) .kicker,body .hero .eyebrow{
+  display:table;background:#318CE7;color:#04213F;padding:6px 13px;border-radius:7px;letter-spacing:.08em}
+body .btn-bleu,body .tag-ok,body .prod__st,body .onglet[aria-selected="true"]{background:#318CE7;color:#04213F;border-color:#318CE7}
+body .zone .delai{color:var(--bleu-fonce)}
+body .hero .socle b{color:var(--bleu-fonce)}
+body .prod{position:relative}
+body .prod__st{position:absolute;top:14px;right:auto;left:14px;z-index:3;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:6px 12px;border-radius:999px;box-shadow:0 3px 10px rgba(27,53,80,.2)}
+body .prod h4{padding-right:0}
+body .prod .illus{flex:none;font-size:12.5px;margin-top:6px}
+
+/* ---- téléphone : les briques d'abord, en pleine lumière, le texte dessous ---- */
+@media(max-width:1000px){
+  body .hero::after{display:none}
+  body .hero .hero__bg{position:relative;inset:auto;width:100%;height:74vw;max-height:46vh;overflow:hidden;border-bottom:5px solid #FF9B00}
+  body .hero .hero__bg img{animation:none;transform:none;object-position:42% 50%}
+  body .hero .wrap{padding-top:0}
+  body .hero img.marque{margin:-34px auto 16px;height:66px;position:relative!important;animation:none}
+  body .hero .eyebrow{margin-left:auto;margin-right:auto}
+  body .pan:nth-child(2){order:-1;min-height:0}
+  body .pan{display:flex;flex-direction:column}
+  body .pan img{position:static;height:200px;animation:none;transform:none}
+  body .pan:nth-child(2) img{height:64vw;max-height:330px}
+  body .pan__in{position:static}
+  body .banniere .marque{display:none}
+}
