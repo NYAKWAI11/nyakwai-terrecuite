@@ -95,7 +95,7 @@
     var i = el('img');
     i.src = SOURCE + encodeURIComponent(a.image);
     i.alt = 'Affiche : ' + a.titre;
-    i.width = 800; i.height = 1000; i.loading = 'lazy';
+    i.width = 1080; i.height = 1350; i.loading = 'lazy';
     c.appendChild(i);
     var corps = el('div', 'mkw-corps');
     var t = el('time', '', new Date(a.paraitLe).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }));
