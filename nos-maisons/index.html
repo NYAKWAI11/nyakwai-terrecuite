@@ -1,117 +1,44 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-racine="../">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nos maisons · Voyez votre maison avant de construire · MIENYAKWAISO ANWANZE SARL</title>
-<meta name="description" content="Voyez votre maison en 3D avant de construire, puis suivez votre chantier étape par étape depuis l&#x27;étranger. Mienyakwaiso Anwanze SARL, Toumodi, Côte d&#x27;Ivoire.">
-<meta name="theme-color" content="#1257A8">
-<link rel="icon" href="logo-nyakwai.jpg">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="MIENYAKWAISO ANWANZE SARL">
-<meta property="og:locale" content="fr_CI">
-<meta property="og:title" content="Nos maisons · Voyez votre maison avant de construire">
-<meta property="og:description" content="Voyez votre maison en 3D avant de construire, puis suivez votre chantier étape par étape depuis l&#x27;étranger. Mienyakwaiso Anwanze SARL, Toumodi, Côte d&#x27;Ivoire.">
-<meta property="og:image" content="https://mienyakwaiso.com/images/partage-accueil.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=Public+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Construire au pays · NYAKWAÏ Terre cuite</title>
+<meta name="description" content="Voyez votre maison en 3D avant de construire, puis suivez votre chantier étape par étape, depuis Paris, Abidjan ou Montréal.">
 
-<style>
-:root{--bleu:#318CE7;--bleu-fonce:#1257A8;--orange:#FF9B00;--orange-fonce:#D97800;--encre:#0B1A2B;--papier:#FBFAF8;
---sable:#EAF5FF;--gris:#56626F;--ligne:#DCE4EC;--wa:#25D366;--display:"Bricolage Grotesque",system-ui,sans-serif;
---sans:"Public Sans",system-ui,-apple-system,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{font-family:var(--sans);color:var(--encre);background:var(--papier);line-height:1.6;font-size:17px}
-img{max-width:100%;display:block}
-h1,h2,h3{font-family:var(--display);line-height:1.15;letter-spacing:-.02em}
-a{color:inherit}
-a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.lien-evitement{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:10}
-.lien-evitement:focus{left:8px}
-header{background:var(--bleu-fonce);color:#fff}
-.barre{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.barre img{height:44px;width:44px;border-radius:8px;object-fit:cover}
-.barre .nom{font-family:var(--display);font-weight:700;font-size:1.05rem}
-.barre a.retour{margin-left:auto;text-decoration:none;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:6px 14px;font-size:.92rem}
-.tete{max-width:1080px;margin:0 auto;padding:28px 16px 32px}
-.tete h1{font-size:clamp(2rem,6vw,3rem)}
-.tete p{max-width:680px;margin-top:8px;font-size:1.1rem;color:#E4EEF9}
-main{max-width:1080px;margin:0 auto;padding:20px 16px 8px;display:grid;gap:22px}
-.maison,.bloc{background:#fff;border:1px solid var(--ligne);border-radius:16px;overflow:hidden}
-.maison .couverture{width:100%;aspect-ratio:16/9;object-fit:cover}
-.texte{padding:16px 18px}
-.texte h2{color:var(--bleu-fonce);font-size:1.6rem}
-.carac{color:var(--gris);margin:2px 0 8px}
-.prix{font-size:1.1rem;margin-bottom:10px}
-.btn{display:inline-block;font-weight:700;padding:11px 18px;border-radius:999px;text-decoration:none}
-.btn-wa{background:var(--wa);color:#05361a}
-.btn-orange{background:var(--orange);color:var(--encre)}
-video,model-viewer{width:100%;display:block}
-video{background:#000}
-model-viewer{height:420px;background:var(--sable)}
-.aide{margin:6px 18px;font-size:.88rem;color:var(--gris)}
-.galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:6px;padding:8px 18px}
-.galerie img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
-.mention{margin:8px 18px 16px;font-size:.82rem;color:var(--gris)}
-.bloc{padding:20px 18px}
-.bloc h2{color:var(--bleu-fonce);font-size:1.5rem;margin-bottom:6px}
-.bloc p{margin-bottom:12px;max-width:760px}
-.bloc.orange{background:var(--orange);border-color:var(--orange-fonce);color:var(--encre)}
-.bloc.orange h2{color:var(--encre)}
-.etapes{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:6px 0 14px;list-style:none}
-.etapes li{background:var(--sable);border-radius:12px;padding:12px 14px}
-.etapes b{display:block;font-family:var(--display);color:var(--bleu-fonce)}
-footer{text-align:center;padding:26px 16px;color:var(--gris);font-size:.92rem}
-footer a{color:var(--bleu-fonce)}
-@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
-</style>
+<link rel="canonical" href="https://terrecuite.ci/nos-maisons/"><link rel="icon" href="../images/logo.jpg"><meta name="theme-color" content="#318CE7">
+<meta property="og:type" content="website"><meta property="og:site_name" content="NYAKWAÏ Terre cuite"><meta property="og:locale" content="fr_CI"><meta property="og:url" content="https://terrecuite.ci/nos-maisons/"><meta property="og:title" content="Construire au pays"><meta property="og:description" content="Voyez votre maison en 3D avant de construire, puis suivez votre chantier étape par étape, depuis Paris, Abidjan ou Montréal."><meta property="og:image" content="https://mienyakwaiso.com/images/partage-terre-cuite.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Public+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../site.css?v=2">
+
 </head>
-<body>
-<a class="lien-evitement" href="#contenu">Aller au contenu</a>
-<header>
-  <div class="barre">
-    <img src="logo-nyakwai.jpg" alt="" width="44" height="44">
-    <span class="nom">MIENYAKWAISO ANWANZE SARL</span>
-    <a class="retour" href="../">← Retour au site</a>
-  </div>
-  <div class="tete">
-    <h1>Nos maisons</h1>
-    <p>Voyez votre maison avant de construire. Suivez votre chantier depuis Paris, Abidjan ou Montréal.</p>
-  </div>
-</header>
-<main id="contenu">
+<body class="a-rail">
+<a class="evite" href="#contenu">Aller au contenu</a>
+<header class="tete"><div class="large"><a class="logo" href=".././" aria-label="NYAKWAÏ Terre cuite, accueil"><img src="../images/logo.jpg" alt="" width="66" height="50"><span>NYAKWAÏ<small>Terre cuite</small></span></a>
+<nav class="menu" id="menu" aria-label="Menu principal"><div><button type="button" aria-expanded="false">Nos produits</button><div class="volet"><div class="large"><div><a href="../mur.html" tabindex="-1" aria-hidden="true"><img src="../images/w/cuites-pile-face-large-640.webp" alt="" loading="lazy" width="640" height="360"></a><h3><a href="../mur.html">Mur</a></h3><ul><li><a href="../brique-pleine.html">Brique pleine</a></li><li><a href="../brique-perforee.html">Brique perforée</a></li><li><a href="../second-choix.html">Second choix</a></li></ul></div><div><a href="../facade.html" tabindex="-1" aria-hidden="true"><img src="../images/w/parement-mur-640.webp" alt="" loading="lazy" width="640" height="360"></a><h3><a href="../facade.html">Façade</a></h3><ul><li><a href="../brique-pleine.html">Brique pleine</a></li><li><a href="../plaquette-de-parement.html">Plaquette de parement</a></li></ul></div><div><a href="../tuile.html" tabindex="-1" aria-hidden="true"><img src="../images/w/tuile-640.webp" alt="" loading="lazy" width="640" height="360"></a><h3><a href="../tuile.html">Toiture</a></h3><ul><li><a href="../tuile.html">Tuile de terre cuite</a></li></ul></div><div><a href="../tomette.html" tabindex="-1" aria-hidden="true"><img src="../images/w/tomette-640.webp" alt="" loading="lazy" width="640" height="360"></a><h3><a href="../tomette.html">Sol</a></h3><ul><li><a href="../tomette.html">Tomette</a></li></ul></div><div><a href="../claustra.html" tabindex="-1" aria-hidden="true"><img src="../images/w/claustra-terre-640.webp" alt="" loading="lazy" width="640" height="360"></a><h3><a href="../claustra.html">Claustra</a></h3><ul><li><a href="../claustra.html">Claustra et brise-soleil</a></li></ul></div><div><a href="../hourdis.html" tabindex="-1" aria-hidden="true"><img src="../images/w/hourdis-640.webp" alt="" loading="lazy" width="640" height="360"></a><h3><a href="../hourdis.html">Plancher</a></h3><ul><li><a href="../hourdis.html">Hourdis</a></li></ul></div><div><a href="../catalogue.html" tabindex="-1" aria-hidden="true"><img src="../images/w/cuites-pile-perspective-640.webp" alt="" loading="lazy" width="640" height="360"></a><h3><a href="../catalogue.html">Toute la gamme</a></h3><ul><li><a href="../catalogue.html">Rechercher un produit</a></li><li><a href="../calcul.html">Calculer mon mur</a></li></ul></div></div></div></div><div><button type="button" aria-expanded="false">Nos services</button><div class="volet"><div class="large"><div><h3><a href="../calcul.html">Planifier</a></h3><ul><li><a href="../calcul.html">Calculer et dessiner mon mur</a></li><li><a href="../contact.html#construire-au-pays">Demander mon devis au m²</a></li></ul></div><div><h3><a href="../inspirations.html">S'inspirer</a></h3><ul><li><a href="../inspirations.html">Galerie d'inspirations</a></li><li><a href="../heritage.html">Notre héritage de terre</a></li></ul></div><div><h3><a href="../pose.html">Mettre en œuvre</a></h3><ul><li><a href="../pose.html">Stocker et poser ses briques</a></li><li><a href="../faq.html">Questions fréquentes</a></li></ul></div><div><h3><a href="../actualites.html">Suivre</a></h3><ul><li><a href="../actualites.html">Nos actualités</a></li><li><a href="https://www.facebook.com/nyakwai">Notre page Facebook</a></li></ul></div></div></div></div><a href="../pourquoi.html">Pourquoi la terre cuite</a><a href="../nos-maisons/" class="ici" aria-current="page">Construire au pays</a><div><button type="button" aria-expanded="false">Nous connaître</button><div class="volet"><div class="large"><div><h3><a href="../briqueterie.html">La briqueterie</a></h3><ul><li><a href="../briqueterie.html">De l'argile à la brique</a></li><li><a href="../briqueterie.html#etapes">Où nous en sommes</a></li></ul></div><div><h3><a href="../entreprise.html">L'entreprise</a></h3><ul><li><a href="../entreprise.html">Qui sommes-nous</a></li><li><a href="../heritage.html">Notre héritage</a></li><li><a href="https://mienyakwaiso.com/">La maison mère</a></li></ul></div><div><h3><a href="../partenaires.html">Travailler ensemble</a></h3><ul><li><a href="../partenaires.html#architectes">Architectes et prescripteurs</a></li><li><a href="../partenaires.html#investisseurs">Investisseurs</a></li><li><a href="../partenaires.html#combustible">Fournisseurs de combustible</a></li></ul></div></div></div></div></nav>
+<div class="tete__outils"><button class="rond" type="button" data-rech aria-label="Rechercher"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg></button><button class="rond burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></div></header>
+<main id="contenu"><nav class="large fil" aria-label="Fil d'Ariane"><a href=".././">Accueil</a><span>›</span><b>Construire au pays</b></nav>
 
-<section class="bloc" aria-labelledby="bientot">
-  <h2 id="bientot">Nos premières maisons arrivent ici</h2>
-  <p>Chaque maison que nous construisons sera présentée sur cette page — en images, en vidéo et en 3D — avec l'accord de
-  son propriétaire, et jamais son nom ni son adresse.</p>
-</section>
-<section class="bloc" aria-labelledby="comment">
-  <h2 id="comment">Construire au pays, sans avoir peur</h2>
-  <ol class="etapes">
-    <li><b>1. Votre maison en 3D</b>Avant le premier coup de pioche, vous la voyez sous tous les angles, de jour comme de nuit.</li>
-    <li><b>2. Un devis détaillé</b>Tiré du plan validé, ligne par ligne, avec le calendrier des paiements étape par étape.</li>
-    <li><b>3. Votre chantier en direct</b>Un lien privé : l'avancement, les photos du chantier, ce que vous avez payé et ce qui reste.</li>
-    <li><b>4. Des briques d'ici</b>Nous construisons avec les briques NYAKWAI de notre briqueterie.</li>
-  </ol>
-  <a class="btn btn-wa" href="https://wa.me/2250585794969?text=Bonjour%2C%20j%27ai%20vu%20votre%20page%20%C2%AB%20Nos%20maisons%20%C2%BB.%20Je%20voudrais%20construire%20ma%20maison%20et%20en%20parler%20avec%20vous." target="_blank" rel="noopener">Parler de mon projet — WhatsApp</a>
-</section>
-<section class="bloc orange" aria-labelledby="croquis">
-  <h2 id="croquis">Du croquis à la 3D</h2>
-  <p>Vous avez un plan, ou un simple croquis à la main ? Photographiez-le et envoyez-le-nous : nous le lisons et vous
-  renvoyons votre maison en 3D, avec une estimation.</p>
-  <a class="btn btn-wa" href="https://wa.me/2250585794969?text=Bonjour%2C%20je%20vous%20envoie%20la%20photo%20de%20mon%20plan%20%28ou%20de%20mon%20croquis%29%20pour%20recevoir%20ma%20maison%20en%203D." target="_blank" rel="noopener">Envoyer la photo de mon plan — WhatsApp</a>
-</section>
+<div class="bandeau"><img src="../images/w/architectes-chantier-1400.webp" srcset="../images/w/architectes-chantier-640.webp 640w, ../images/w/architectes-chantier-1400.webp 1400w" sizes="100vw" width="1400" height="935" alt="Lecture d'un plan devant un bâtiment" fetchpriority="high"><span class="illus">Image d'illustration</span></div><div class="large ouverture"><h1>Voyez votre maison avant de construire</h1><p>Puis suivez votre chantier étape par étape, depuis Paris, Abidjan ou Montréal.</p><div class="boutons"><a class="btn" href="../contact.html#construire-au-pays">Parler de mon projet</a></div></div>
+<section class="gris"><div class="large"><h2>Construire au pays, sans avoir peur</h2><div class="quatre" style="margin-top:20px"><div class="encart" style="background:#fff"><h3>1. Votre maison en 3D</h3><p>Avant le premier coup de pioche, vous la voyez sous tous les angles, de jour comme de nuit.</p></div><div class="encart" style="background:#fff"><h3>2. Un devis détaillé</h3><p>Tiré du plan validé, ligne par ligne, avec le calendrier des paiements étape par étape.</p></div><div class="encart" style="background:#fff"><h3>3. Votre chantier en direct</h3><p>L'avancement, les photos, ce que vous avez payé et ce qui reste.</p></div><div class="encart" style="background:#fff"><h3>4. Des briques d'ici</h3><p>Nous construisons avec les briques NYAKWAÏ de notre briqueterie.</p></div></div></div></section>
+<section><div class="large deux egal"><div class="prose"><h2>Du croquis à la 3D</h2><p>Vous avez un plan, ou un simple croquis à la main ? Photographiez-le et envoyez-le-nous : nous le lisons et vous renvoyons votre maison en 3D, avec une estimation.</p><div class="boutons" style="margin-top:22px"><a class="btn" href="https://wa.me/2250585794969?text=Bonjour%2C%20je%20vous%20envoie%20la%20photo%20de%20mon%20plan%20pour%20voir%20ma%20maison%20en%203D."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.300 19z"/><path d="M9 8.500c0 4 2.500 6.500 6.500 6.500l.5-2-2.200-1-1 1c-1.300-.5-2.300-1.500-2.800-2.800l1-1L10 7z"/></svg>Envoyer mon plan</a></div></div><div><div class="zoom"><img src="../images/w/architecte-640.webp" srcset="../images/w/architecte-640.webp 640w, ../images/w/architecte-1400.webp 1400w" sizes="(max-width:760px) 100vw, 33vw" width="1400" height="933" alt="Une personne casquée lit un plan" loading="lazy"></div><p class="legende">Image d'illustration.</p></div></div></section>
+<section class="gris"><div class="large prose"><h2>Nos premières maisons arrivent ici</h2><p>Chaque maison que nous construisons sera présentée sur cette page, en images, en vidéo et en 3D, avec l'accord de son propriétaire, et jamais son nom ni son adresse.</p></div></section><section class="question"><img src="../images/w/cuites-pile-perspective-640.webp" srcset="../images/w/cuites-pile-perspective-640.webp 640w, ../images/w/cuites-pile-perspective-1400.webp 1400w" sizes="100vw" width="1400" height="576" alt="" loading="lazy"><div><h2>Parlons de votre maison</h2><p>Une surface, un plan, ou simplement une idée : dites-nous ce que vous voulez bâtir.</p><div class="boutons"><a class="btn" href="../contact.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg>Contactez-nous</a></div></div></section>
 </main>
-<footer>
-  <p>MIENYAKWAISO ANWANZE SARL — Toumodi, Côte d'Ivoire · WhatsApp +225 05 85 79 49 69</p>
-  <p><a href="../">Accueil du site</a></p>
-</footer>
-<script src="../prospection.js" defer></script>
-</body>
-</html>
+
+<div class="promesses"><ul class="large"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.500 12.300 3 3 6-6.300"/></svg>Une argile que nous extrayons nous-mêmes</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 9.7h18M3 14.3h18M9 5v4.7M15 5v4.7M6 9.7v4.6M12 9.7v4.6M18 9.7v4.6M9 14.3V19M15 14.3V19"/></svg>55 briques grand format par m² de mur</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 9.500h4l3.500 3.500v3H14z"/><circle cx="7" cy="18" r="2"/><circle cx="17.500" cy="18" r="2"/></svg>Livraison partout en Côte d'Ivoire</li></ul></div>
+<div class="portes"><div class="large trois"><div><a class="btn" href="../contact.html#construire-au-pays">Demander mon devis</a></div><div><a class="btn" href="../calcul.html">Calculer mon mur</a></div><div><a class="btn" href="../partenaires.html">Devenir partenaire</a></div></div></div>
+<footer class="pied"><div class="large">
+<div class="haut"><a class="logo" href=".././"><img src="../images/logo.jpg" alt="" width="66" height="50" loading="lazy"><span>NYAKWAÏ Terre cuite<small>Pôle terre cuite de MIENYAKWAISO ANWANZE SARL</small></span></a>
+<div class="reseaux"><a href="https://www.facebook.com/nyakwai" aria-label="Notre page Facebook"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-7.500h2.700l.5-3.200H14V8.300c0-1 .4-1.700 1.800-1.700h1.500V3.700C16.900 3.600 16 3.500 15 3.500c-2.500 0-4.200 1.500-4.200 4.300v2.500H8v3.200h2.800V21z"/></svg></a><a href="https://www.instagram.com/mienyakwaisoanwanzesarl" aria-label="Notre compte Instagram"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></a><a href="https://wa.me/2250585794969?text=Bonjour%2C%20je%20vous%20contacte%20au%20sujet%20de%20la%20terre%20cuite." aria-label="Nous écrire sur WhatsApp"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.300 19z"/><path d="M9 8.500c0 4 2.500 6.500 6.500 6.500l.5-2-2.200-1-1 1c-1.300-.5-2.300-1.500-2.800-2.800l1-1L10 7z"/></svg></a></div></div>
+<div class="cols">
+<div><h2>Nos produits</h2><ul><li><a href="../mur.html">Mur</a></li><li><a href="../facade.html">Façade</a></li><li><a href="../tuile.html">Toiture</a></li><li><a href="../tomette.html">Sol</a></li><li><a href="../claustra.html">Claustra</a></li><li><a href="../hourdis.html">Plancher</a></li><li><a href="../catalogue.html">Toute la gamme</a></li></ul></div>
+<div><h2>Vos services</h2><ul><li><a href="../calcul.html">Calculer mon mur</a></li><li><a href="../inspirations.html">Inspirations</a></li><li><a href="../pose.html">Stocker et poser</a></li><li><a href="../faq.html">Questions fréquentes</a></li><li><a href="../nos-maisons/">Construire au pays</a></li></ul></div>
+<div><h2>Vos informations</h2><ul><li><a href="../actualites.html">Actualités</a></li><li><a href="../briqueterie.html">La briqueterie</a></li><li><a href="../pourquoi.html">Pourquoi la terre cuite</a></li><li><a href="../entreprise.html">L'entreprise</a></li><li><a href="../partenaires.html">Partenaires</a></li></ul></div>
+<div><h2>Nous joindre</h2><ul><li><a href="tel:+2250585794969">+225 05 85 79 49 69</a></li><li><a href="https://wa.me/2250585794969?text=Bonjour%2C%20je%20vous%20contacte%20au%20sujet%20de%20la%20terre%20cuite.">WhatsApp</a></li><li><a href="mailto:contact@mienyakwaiso.com">contact@mienyakwaiso.com</a></li><li><a href="../contact.html">Usine : bordure de l'autoroute A3, Toumodi</a></li></ul></div></div>
+<p class="note">Les photos de nos briques et de notre séchoir sont prises chez nous, à Toumodi. Les images signalées « Image d'illustration » et les références du patrimoine ne sont pas des réalisations de l'entreprise. Nos briques ne sont pas encore passées au laboratoire : aucune caractéristique technique n'est annoncée avant les essais.</p>
+</div></footer>
+<div class="fin">© 2027 MIENYAKWAISO ANWANZE SARL · Toumodi, Côte d'Ivoire</div>
+<div class="rail"><button type="button" data-rech><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg>Rechercher</button><a href="../calcul.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 9.7h18M3 14.3h18M9 5v4.7M15 5v4.7M6 9.7v4.6M12 9.7v4.6M18 9.7v4.6M9 14.3V19M15 14.3V19"/></svg>Mon mur</a><a href="../contact.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg>Contact</a><a href="https://wa.me/2250585794969?text=Bonjour%2C%20je%20vous%20%C3%A9cris%20depuis%20terrecuite.ci%20(Construire%20au%20pays)."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.300 19z"/><path d="M9 8.500c0 4 2.500 6.500 6.500 6.500l.5-2-2.200-1-1 1c-1.300-.5-2.300-1.500-2.800-2.800l1-1L10 7z"/></svg>WhatsApp</a></div>
+<dialog class="rech" aria-label="Rechercher sur le site"><form><input type="search" placeholder="Brique, toiture, clôture, livraison…" aria-label="Votre recherche" autocomplete="off"><button class="rond ferme" type="button" aria-label="Fermer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><ul></ul><p hidden>Rien trouvé. Posez-nous la question sur WhatsApp : +225 05 85 79 49 69.</p></dialog>
+<script src="../site.js?v=2" defer></script><script src="../agrandir.js?v=2" defer></script><script src="../prospection.js?v=3" defer></script>
+</body></html>
